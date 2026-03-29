@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: flexoppor-spa
+    env: static
+    buildCommand: "" 
+    staticPublishPath: ./
